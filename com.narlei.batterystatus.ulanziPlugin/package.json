@@ -1,0 +1,16 @@
+{
+  "name": "battery-status",
+  "version": "1.0.0",
+  "description": "Ulanzi Deck plugin that shows the battery level of connected peripherals (Bluetooth headphones, mice, keyboards, Apple Magic accessories, Logitech devices on a Logi Bolt receiver) and the Mac itself.",
+  "author": "Narlei Moreira",
+  "license": "MIT",
+  "main": "plugin/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node plugin/app.js"
+  },
+  "dependencies": {
+    "node-hid": "3.4.0",
+    "ws": "8.21.0"
+  }
+}

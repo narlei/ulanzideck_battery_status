@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover" />
+  <title>Battery Status</title>
+  <link rel="stylesheet" href="../libs/css/uspi.css">
+  <style>
+    .panel { padding: 8px 12px; font-size: 12px; line-height: 1.5; }
+    .panel p { margin: 0 0 8px; opacity: 0.85; }
+    .panel .muted { opacity: 0.6; font-size: 11px; }
+    .refresh-row { display: flex; justify-content: flex-end; margin: 4px 10px 10px; }
+    .refresh-row button { width: auto; padding: 0 14px; height: 26px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="udpi-wrapper hidden uspi-wrapper">
+    <form id="property-inspector">
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize="deviceLabel">Device</div>
+        <select class="uspi-item-value" name="deviceId" id="deviceId">
+          <option value="" data-localize="loadingOption">Loading devices…</option>
+        </select>
+      </div>
+
+      <div class="uspi-item">
+        <div class="uspi-item-label" data-localize="nameLabel">Button name</div>
+        <input class="uspi-item-value" type="text" id="customLabel" name="customLabel"
+               placeholder="Leave empty to use the device name" maxlength="24">
+      </div>
+
+      <div class="refresh-row">
+        <button type="button" id="refreshBtn" data-localize="refreshBtn">Refresh list</button>
+      </div>
+
+      <div class="panel">
+        <p class="muted" data-localize="hint">Lists every peripheral that reports a battery — Bluetooth headphones and earbuds, mice and keyboards, Apple Magic accessories, Logitech devices on a Logi Bolt / Unifying receiver — plus your Mac's own battery. If a device isn't shown, wake it up (move the mouse / press a key) and click "Refresh list".</p>
+        <p class="muted" data-localize="refreshHint">The button updates every 30 seconds. Press it any time to check instantly.</p>
+      </div>
+    </form>
+  </div>
+
+  <script src="../libs/js/constants.js"></script>
+  <script src="../libs/js/eventEmitter.js"></script>
+  <script src="../libs/js/timers.js"></script>
+  <script src="../libs/js/utils.js"></script>
+  <script src="../libs/js/ulanziApi.js"></script>
+  <script src="./inspector.js"></script>
+</body>
+</html>

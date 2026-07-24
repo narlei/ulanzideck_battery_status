@@ -1,0 +1,16 @@
+{
+  "cover": "resources/cover.png",
+  "screenshots": [
+    "resources/cover.png",
+    "resources/banner1.png",
+    "resources/banner2.png"
+  ],
+  "longDescription": "Battery Status turns an Ulanzi Deck button into a live battery gauge for any peripheral on your Mac. Pick a device in the Property Inspector — Bluetooth headphones or earbuds (the lower of the two earbuds is shown so you're never caught out), a wireless mouse or keyboard, an Apple Magic accessory, or a Logitech device on a Logi Bolt / Unifying receiver (yes, even the ones that never show up in macOS) — or your Mac's own battery, and the button shows the level with a colour that shifts from green to amber to red as it drains. Give each button its own device to watch your whole desk at once, and rename any button when the system name is too long. Charging shows a bolt badge; a paired device that has stepped away keeps its last known level. The gauge refreshes on its own, and the moment you press the button. Everything is read locally on your Mac — no accounts, no network.",
+  "deviceTypes": [
+    "deck"
+  ],
+  "tags": [
+    "tools",
+    "utilities"
+  ]
+}

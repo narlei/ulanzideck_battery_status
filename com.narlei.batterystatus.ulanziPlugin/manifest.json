@@ -1,0 +1,42 @@
+{
+  "Author": "Narlei Moreira",
+  "Name": "Battery Status",
+  "Description": "See the battery level of your peripherals on an Ulanzi Deck button — Bluetooth headphones and earbuds, mice, keyboards, Apple Magic accessories, Logitech devices on a Logi Bolt / Unifying receiver — plus your Mac's own battery. Pick which device each button watches from the Property Inspector.",
+  "Icon": "resources/icon.png",
+  "Version": "1.0.0",
+  "Category": "Battery Status",
+  "CategoryIcon": "resources/icon.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "PrivateAPI": true,
+  "SupportedInMultiActions": false,
+  "UUID": "com.narlei.batterystatus.plugin",
+  "URL": "https://github.com/narlei/ulanzideck_battery_status",
+  "Actions": [
+    {
+      "Name": "Battery Status",
+      "Tooltip": "Shows the battery level of the selected device. Click to check again right away.",
+      "Icon": "resources/icon.png",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "UUID": "com.narlei.batterystatus.plugin.level",
+      "States": [
+        {
+          "Image": "resources/icon.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Controllers": [
+        "Keypad"
+      ]
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Software": {
+    "MinVersion": "3.0.11"
+  }
+}
